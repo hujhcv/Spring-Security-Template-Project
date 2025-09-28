@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/health_manager
+    username: postgres
+    password: 123456
+
+jwt:
+  secret: "yourSuperSecretKeyMustBeAtLeast32CharsMustBeAtLeast32Chars"
+  expiration: 86400000 # 24???????
+  issuer: "liimou-health-manager"
